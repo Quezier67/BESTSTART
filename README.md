@@ -1,14 +1,15 @@
-<img width="1024" height="1024" alt="avatar" src="https://github.com/user-attachments/assets/b73fcbe3-a645-442b-8a3c-89922bf2638d" />
 <div align="center">
+
+<img src="avatar.png" width="130" height="130" alt="BESTSTART Logo" />
 
 # ⚡ BESTSTART
 
 **Оптимизатор Windows и студия цветокоррекции для Rust и киберспорта.**  
 *Создавался в первую очередь для себя и личного ПК — без пустышек, мусора и потери FPS.*
 
-![Platform](https://shields.io)
-![Status](https://shields.io)
-![Release](https://shields.io)
+[![Platform](https://shields.io)](https://github.com)
+[![EAC Status](https://shields.io)](https://github.com)
+[![Latest Release](https://shields.io)](https://github.com)
 
 ### 📥 [СКАЧАТЬ ПОСЛЕДНЮЮ ВЕРСИЮ (BESTSTART v2.6)](https://github.com)
 
