@@ -1,3 +1,4 @@
+<img width="1024" height="1024" alt="avatar" src="https://github.com/user-attachments/assets/b73fcbe3-a645-442b-8a3c-89922bf2638d" />
 <div align="center">
 
 # ⚡ BESTSTART
