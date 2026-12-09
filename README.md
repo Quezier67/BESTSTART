@@ -2,18 +2,23 @@
 
 <img src="avatar.png" width="130" height="130" alt="BESTSTART Logo" />
 
+<div align="center">
+
+<img src="avatar.png" width="130" height="130" alt="BESTSTART Logo" />
+
 # ⚡ BESTSTART
 
 **Оптимизатор Windows и студия цветокоррекции для Rust и киберспорта.**  
 *Создавался в первую очередь для себя и личного ПК — без пустышек, мусора и потери FPS.*
 
-[![Platform](https://shields.io)](https://github.com)
-[![EAC Status](https://shields.io)](https://github.com)
-[![Latest Release](https://shields.io)](https://github.com)
+[![Platform](https://shields.io)](../../releases/latest)
+[![EAC Status](https://shields.io)](../../releases/latest)
+[![Latest Release](https://shields.io)](../../releases/latest)
 
-### 📥 [СКАЧАТЬ ПОСЛЕДНЮЮ ВЕРСИЮ (BESTSTART v2.6)](https://github.com)
+### 📥 [СКАЧАТЬ ПОСЛЕДНЮЮ ВЕРСИЮ (BESTSTART v2.6)](../../releases/latest)
 
 </div>
+
 
 ---
 
@@ -27,14 +32,14 @@
 
 ### 📦 История релизов и скачивание
 
-#### 🚀 [BESTSTART v2.6 (Актуальный билд)](https://github.com)
+#### 🚀 [BESTSTART v2.6 (Актуальный билд)](../../releases/tag/v2.6)
 * **Студия цветокоррекции (вкладка «Экран»):** аппаратный Digital Vibrance до 300%, осветление тёмных углов и пещер (Night Boost), контрастность, цветовая температура и HSL-акценты на красные/зелёные скины без окрашивания белого цвета.
 * **Live Preview и пресеты:** настройка цветов на игровом скриншоте (можно загрузить свой кадр) и сохранение пользовательских профилей.
 * **Zapret в один клик:** автоматическое скачивание и распаковка обхода Discord и YouTube в `C:\Zapret`.
 * **Автозапуск и системный трей:** тихий старт с Windows и сворачивание в трей для сохранения цветовых настроек.
 * **Обновлённый Дашборд:** мониторинг ОЗУ/диска, быстрый запуск Rust и лента обновлений.
 
-#### ⚡ [BESTSTART v2.0 (Базовый релиз)](https://github.com)
+#### ⚡ [BESTSTART v2.0 (Базовый релиз)](../../releases/tag/v2.0)
 * **22 системных и игровых твика:** приоритет CPU и I/O для `RustClient.exe`, отключение GameDVR, HAGS, MPO, троттлинга сети и фоновых служб.
 * **Автоустановка софта:** прямой загрузчик Steam, Chrome, Discord, 7-Zip и Notepad++.
 * **Кастомизация:** 6 тем оформления, акцентные цвета и экспорт бэкапа реестра в `.reg`.
