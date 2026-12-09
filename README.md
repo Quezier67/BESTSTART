@@ -1,3 +1,4 @@
+<img width="1024" height="1024" alt="avatar" src="https://github.com/user-attachments/assets/f5fb594c-97c8-44bb-bd0f-345275c37467" />
 <div align="center">
 
 <img src="avatar.png" width="130" height="130" alt="BESTSTART Logo" />
